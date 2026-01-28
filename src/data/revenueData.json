@@ -1,0 +1,14 @@
+[
+  { "month": "Jan", "online": 190000, "retail": 120000, "partner": 85000 },
+  { "month": "Feb", "online": 175000, "retail": 115000, "partner": 80000 },
+  { "month": "Mar", "online": 210000, "retail": 140000, "partner": 100000 },
+  { "month": "Apr", "online": 120000, "retail": 80000, "partner": 50000 },
+  { "month": "May", "online": 135000, "retail": 82000, "partner": 52000 },
+  { "month": "Jun", "online": 128000, "retail": 79000, "partner": 48000 },
+  { "month": "Jul", "online": 150000, "retail": 90000, "partner": 60000 },
+  { "month": "Aug", "online": 160000, "retail": 95000, "partner": 65000 },
+  { "month": "Sep", "online": 155000, "retail": 92000, "partner": 63000 },
+  { "month": "Oct", "online": 180000, "retail": 110000, "partner": 75000 },
+  { "month": "Nov", "online": 200000, "retail": 130000, "partner": 90000 },
+  { "month": "Dec", "online": 220000, "retail": 150000, "partner": 105000 }
+]
